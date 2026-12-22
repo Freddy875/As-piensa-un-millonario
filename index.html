@@ -1,70 +1,318 @@
 <!DOCTYPE html>
 <html lang="es">
 
+<!-- ===========================================
+     ASÍ PIENSA UN MILLONARIO
+     Práctica M5 - Selectores CSS
+=========================================== -->
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Así piensa un millonario</title>
+    <meta name="claude:search" content="Página en español con las notas completas de Así piensa un millonario: siete ideas sobre dinero y negocios, una por empresario, con menú fijo y resumen final. Secciones en blanco, azul, amarillo, rojo y naranja, los colores de la portada. Práctica de selectores CSS.">
+    <meta name="description" content="Siete ideas sobre el dinero y los negocios, de Warren Buffett a Marcos Galperín.">
 
-    <link rel="icon" href="img/Portada.jpg" type="image/jpg">
+    <!-- Favicon: el dibujo de la portada en formato cuadrado -->
+    <link rel="icon" href="img/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="img/favicon.png">
+
+    <!-- Tipografías: Anton para títulos y Barlow para el texto -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600;700&display=swap">
+
+    <link rel="stylesheet" href="estilos.css">
 </head>
 
 <body>
 
     <!-- ===========================================
          PORTADA
+         La imagen es el título de la página.
+         El fondo continúa sus franjas roja y amarilla.
     =========================================== -->
-    <img src="img/Portada.jpg" alt="Portada" width="100%">
-
-
-    <header>
-
-        <h1>Así piensa un millonario</h1>
-
+    <header id="portada">
+        <h1>
+            <img src="img/Portada.jpg" width="1070" height="1470" alt="Así piensa un millonario. Cómo los poderosos obtuvieron sus fortunas">
+        </h1>
     </header>
 
 
     <!-- ===========================================
-        PUNTOS CLAVE
+         MENÚ
     =========================================== -->
+    <nav aria-label="Capítulos">
+        <ul>
+            <li><a href="#buffett">Buffett</a></li>
+            <li><a href="#gates">Gates</a></li>
+            <li><a href="#slim">Slim</a></li>
+            <li><a href="#ma">Ma</a></li>
+            <li><a href="#bezos">Bezos</a></li>
+            <li><a href="#zuckerberg">Zuckerberg</a></li>
+            <li><a href="#galperin">Galperín</a></li>
+            <li><a href="#resumen">Resumen</a></li>
+        </ul>
+    </nav>
 
-    <section>
 
-       <ol>
-            <li>Warren Buffet: El ahorro una prioridad</li>
+    <!-- ===========================================
+         CAPÍTULOS
+    =========================================== -->
+    <main>
 
-            <li>
-                Bill Gates: El éxtio es un pesimo profesor
-            </li>
+        <!-- 1. Blanco -->
+        <article class="capitulo" id="buffett">
+            <div class="titulo">
+                <h2>El ahorro, una prioridad</h2>
+                <h3>Warren Buffett</h3>
+            </div>
 
-            <li>
-                Carlos Slim: La importancia de mantener la austeridad
-            </li>
+            <div class="texto">
+                <p>Una planificación adecuada y ordenada resulta clave para desarrollar finanzas personales con cierta previsibilidad. Los hombres más acaudalados del mundo coinciden en la importancia de reducir gastos innecesarios y vivir de forma sencilla. Separar una parte de los ingresos, tanto para el ahorro como para la inversión, es esencial en la generación de riqueza: es una decisión financiera que todos los multimillonarios comparten.</p>
 
-            <li>
-                Jack Ma: Empleados correctos con habilidades especificas
-            </li>
+                <blockquote>
+                    <p>No ahorres lo que te queda después de gastar, gasta lo que te queda después de ahorrar.</p>
+                    <cite>Warren Buffett</cite>
+                </blockquote>
 
-            <li>
-                Jeff Bezos: Enfocate en el consumidor, no en la competencia
-            </li>
+                <p>Warren Buffett, famoso inversor y empresario estadounidense, uno de los hombres más ricos del mundo, resalta la importancia del ahorro a la hora de tomar decisiones económicas sobre el manejo de los recursos.</p>
+                <p>Generalmente los empresarios exitosos no nacieron con una fortuna bajo el brazo, sino que la construyeron a partir del control estricto de sus finanzas.</p>
+                <p>Lo que se traduce en: un auto promedio, una casa sin lujos, vacaciones en las cercanías. Los pilares del triunfo en términos económicos están al alcance de tus manos si se cumplen ciertas condiciones de austeridad, ahorro e inversión.</p>
 
-            <li>
-                Mark Zuckenberg: El que no arriesga no gana
-            </li>
+                <p class="destacado">El éxito económico es posible con una planificación ordenada en base al ahorro y la inversión. Los millonarios más importantes del mundo destacan el control de las finanzas como un pilar para alcanzar los objetivos esperados.</p>
 
-            <li>
-                Marcos Galperín: La mirada a largo plazo
-            </li>
+                <p>El ahorro funciona como un colchón para los momentos de crisis e incertidumbre. Para que sea efectivo debe convertirse en un hábito. Invertir es la mejor forma de ahorrar. Ahorrar es bueno, invertir es mejor.</p>
+                <p>Es necesaria una visión a largo plazo, una visión de qué hacer con el dinero para aumentar el patrimonio.</p>
+                <p>La educación financiera resulta fundamental desde el inicio de cualquier emprendimiento para que el ahorro no sea una tarea imposible. Para invertir es necesario saber en dónde colocar el dinero y considerar todas las posibilidades antes de tomar una decisión. De este modo se puede reducir al mínimo el riesgo de pérdida.</p>
 
-            <li>
-                Resumen y conclusión
-            </li>
+                <aside class="nota">
+                    <h4>Relación Buffett y Covey</h4>
+                    <p>Warren Buffett, al igual que Stephen Covey, coincide en la idea de que una planificación adecuada es clave para el éxito.</p>
+                </aside>
+            </div>
+        </article>
 
-        </ol>
+        <!-- 2. Azul -->
+        <article class="capitulo" id="gates">
+            <div class="titulo">
+                <h2>El éxito es un pésimo profesor</h2>
+                <h3>Bill Gates</h3>
+            </div>
+
+            <div class="texto">
+                <p>En los medios de comunicación los millonarios se suelen retratar como personas perfectas, sin fisuras ni errores en la toma de decisiones.</p>
+                <p>Pero la perfección no existe para nadie y el éxito tiende a ocultar una historia de fracaso. Las victorias y las derrotas de las personas poderosas pueden ser analizadas con frialdad para convertirse en aprendizajes en el camino de la realización, que es exactamente lo que hacemos en este estudio.</p>
+                <p>El fracaso es parte crucial del éxito en el mundo de los negocios, y sobran ejemplos para demostrarlo:</p>
+
+                <ul>
+                    <li><strong>Steve Jobs</strong>, cofundador de Apple, fue despedido de su propia empresa, aprendió de sus errores y regresó como líder para transformarse en un emblema para el mercado tecnológico.</li>
+                    <li><strong>Elon Musk</strong>, el millonario al frente de compañías como Tesla y SpaceX, vio fallar los tres primeros lanzamientos de SpaceX, pero no se detuvo por eso: el cuarto, en 2008, llegó a la órbita.</li>
+                    <li><strong>Michael Jordan</strong> no fue elegido para el equipo principal de basquetbol de su preparatoria. Jugó en el equipo juvenil, siguió entrenando y llegó a ser una leyenda de la NBA.</li>
+                    <li><strong>J. K. Rowling</strong> fue rechazada por varias editoriales antes de que aceptaran su obra de Harry Potter.</li>
+                </ul>
+
+                <blockquote>
+                    <p>Está bien celebrar los triunfos, pero es más importante ponerle atención a las lecciones que dejan los fracasos. El éxito es un pésimo profesor, seduce a la gente inteligente y le hace pensar que no puede perder.</p>
+                    <cite>Bill Gates, magnate fundador de Microsoft</cite>
+                </blockquote>
+
+                <p>Los millonarios tienen un pasado marcado por fracasos. Los errores y las caídas son obstáculos que dejan experiencias y aprendizajes en el camino del éxito.</p>
+                <p>Fracasar es necesario porque perder es un paso previo para ganar. La derrota en los negocios debe ser vista como una oportunidad para aprender y para crecer. No hay otra manera de darse cuenta de aquello que no funciona y debe cambiarse para llegar al éxito.</p>
+                <p>No se trata de aceptar el fracaso como un fin en sí mismo, sino como un obstáculo necesario para el aprendizaje de valores fundamentales en la senda del crecimiento. Darse cuenta de lo que no funciona, desarrollar resiliencia, aprender a tomar riesgos de manera consciente y reforzar la creatividad son algunas de las herramientas que se pueden incorporar gracias a las caídas y a los golpes.</p>
+                <p>Si un emprendedor logra aprovechar las derrotas con esta mirada, será capaz de desarrollar la mentalidad y las aptitudes que necesita para conseguir sus objetivos.</p>
+
+                <aside class="nota">
+                    <p>Recuerda cómo en la película de La familia del futuro el protagonista, Lewis, debe aprender a soltar el pasado y caminar hacia el futuro. Se frustra cuando se equivoca, pero conoce a una familia que lo anima al fracasar, porque así es cuando aprende más, y es así como se motiva a seguir intentando.</p>
+                    <p>Así como mi terapeuta me dijo que no juzgo los errores de los demás, pero sí soy muy duro con los míos.</p>
+                </aside>
+            </div>
+        </article>
+
+        <!-- 3. Amarillo -->
+        <article class="capitulo" id="slim">
+            <div class="titulo">
+                <h2>La importancia de mantener la austeridad</h2>
+                <h3>Carlos Slim</h3>
+            </div>
+
+            <div class="texto">
+                <p>Los sueños son un gran combustible, en especial cuando recién estamos comenzando. Es normal fundar una empresa o dar comienzo a un negocio soñando con grandes mansiones, autos de alta gama y barcos lujosos. Sin embargo, las personas más acaudaladas del planeta nos enseñan que la austeridad es un valor fundamental para el éxito.</p>
+                <p>La cultura popular ofrece un estereotipo del millonario que despilfarra su dinero en consumos grandilocuentes, una imagen que suele ser diferente a la realidad cotidiana de aquellos que generan más riqueza que un país entero. Pero cuando la cotidianidad de una persona está repleta de productos ostentosos, resulta difícil la acumulación de riqueza.</p>
+                <p>Carlos Slim, el empresario mexicano que se ubica entre las personas más acaudaladas del mundo, resaltó la importancia de mantener la austeridad en tiempos de vacas gordas, con el objetivo de fortalecer, capitalizar y acelerar el desarrollo de una empresa. Además señaló que una actitud austera en tiempos de prosperidad puede ser útil para evitar ajustes dramáticos en épocas de crisis.</p>
+
+                <p class="destacado">La austeridad se impone como un valor fundamental para evitar los gastos innecesarios y generar las condiciones que permitan la acumulación de riqueza.</p>
+
+                <p>Abandonar la ambición de alcanzar cierto estatus social relacionado con la adquisición de bienes y servicios caros deriva en buenos resultados en las finanzas personales y también genera consecuencias positivas en la posibilidad de acumular riqueza.</p>
+
+                <ul>
+                    <li><strong>Warren Buffett</strong> sigue viviendo en la misma casa que compró en 1958.</li>
+                    <li><strong>Steve Jobs</strong> usaba la misma combinación de cuello de tortuga, jeans y tenis todos los días. De esta forma automatizó su vestimenta para dar más espacio a su poder cerebral, como lo comenta Dave Asprey en su libro Game Changers.</li>
+                    <li><strong>Mark Zuckerberg</strong> suele ser visto conduciendo un modesto Honda Fit.</li>
+                </ul>
+
+                <p>Lo que tienen en común es la valoración de la cultura del esfuerzo y el alejamiento de las mieles de la ostentación: se trata de ser, no de aparentar.</p>
+            </div>
+        </article>
+
+        <!-- 4. Rojo -->
+        <article class="capitulo" id="ma">
+            <div class="titulo">
+                <h2>Empleados correctos con habilidades específicas</h2>
+                <h3>Jack Ma</h3>
+            </div>
+
+            <div class="texto">
+                <p>La construcción de equipos de trabajo es una de las tareas fundamentales de cualquier empresario que apunte al éxito. La búsqueda de los mejores trabajadores resulta en un desafío, y los hombres y mujeres más ricos recomiendan afrontarlo con un pensamiento heterodoxo.</p>
+                <p>Los criterios para la contratación de empleados pueden ser variables entre los multimillonarios. Algunos consideran que lo importante es el individuo, y se necesita a los mejores trabajadores para cada uno de los proyectos a desarrollar, pero otros empresarios señalan que no hay que buscar a los obreros perfectos, sino concentrarse en la dinámica.</p>
+                <p>Jack Ma, cofundador de Alibaba Group y su presidente ejecutivo hasta 2019, explicó que necesitas a la gente correcta contigo, no a la mejor. Este empresario chino, que está entre los estrategas más respetados del mundo de los negocios, expresó que una de las claves de su éxito es la contratación de personas capaces de enfrentar desafíos desde perspectivas diferentes. De esta manera, se pueden conseguir herramientas creativas que eleven la productividad y faciliten la resolución de problemas.</p>
+                <p>Construir un equipo de trabajo es tarea fundamental para alcanzar el éxito a largo plazo, y los millonarios más renombrados del planeta sacan a relucir un pensamiento heterodoxo: no se necesita a los mejores empleados, lo ideal es conseguir a los indicados para cada tarea específica.</p>
+                <p>Eso me lleva a la reflexión de que en la era actual de la inteligencia artificial se busca a los empleados más creativos.</p>
+                <p>Los empleados con mejores calificaciones y un currículum impecable pueden ser grandes activos para un líder, pero también suelen tener expectativas de ingresos abultados y una mentalidad individualista. Además, a la hora de desarrollar tareas específicas, es posible que se encuentren con desafíos o dificultades puntuales que la experiencia y trayectoria no alcanzan para resolver.</p>
+
+                <blockquote>
+                    <p>Cuando el equipo está conformado por un montón de científicos es mejor tener un campesino guiando el camino, ya que su forma de pensar es diferente. Es más fácil ganar si se tiene personas viendo las cosas desde perspectivas diferentes.</p>
+                    <cite>Jack Ma</cite>
+                </blockquote>
+
+                <p>Una reflexión parecida aportó Bill Gates, con sentido del humor, cuando le consultaron por la mejor forma de solucionar inconvenientes, que siempre surgen en el desarrollo de proyectos empresariales.</p>
+
+                <blockquote>
+                    <p>Escojo a personas perezosas para las tareas complicadas, porque sé que encontrarán la manera más fácil de hacer su trabajo.</p>
+                    <cite>Bill Gates</cite>
+                </blockquote>
+
+                <aside class="nota">
+                    <p>Recuerdo cómo en la película de Hombres de negro el personaje de Will Smith, el agente J, es seleccionado porque al llegar a la prueba primero se pregunta el porqué está ahí, mientras los demás solo siguen órdenes y repiten lo que dijo el superior. Además es el único al que se le ocurre jalar la mesa para resolver el examen, incómodo y difícil de anotar, y cuando les ofrece usarla a los demás, ellos lo rechazan.</p>
+                    <p>Es una situación donde lo importante no es resolver el ejercicio, sino cómo lo resuelven. Finalmente, en la escena del tiro, los demás disparan primero, mientras que él mira alrededor antes de disparar.</p>
+                </aside>
+            </div>
+        </article>
+
+        <!-- 5. Naranja -->
+        <article class="capitulo" id="bezos">
+            <div class="titulo">
+                <h2>Enfoque en el consumidor, no en la competencia</h2>
+                <h3>Jeff Bezos</h3>
+            </div>
+
+            <div class="texto">
+                <p>Los esfuerzos del emprendedor pueden enfocarse en el análisis y superación de los competidores que existen en el mercado, o bien pueden centrarse en los clientes y sus necesidades. El consejo más común entre los empresarios exitosos señala a ese cliente como nuestro faro a la hora de planificar el desarrollo de una iniciativa.</p>
+                <p>Cuando el enfoque se ubica en las necesidades del consumidor, es más probable diseñar estrategias que proporcionen un valor único a los productos o servicios que el empresario ofrece. Además, ayuda en la construcción de un vínculo sólido con una comunidad, pilar fundamental para el éxito a largo plazo.</p>
+                <p>Lo anterior me recuerda las palabras de Marisa Lazo: que un emprendedor debe concentrarse en el cliente y aprender de las mujeres emprendedoras, que son mucho más empáticas.</p>
+                <p>Por el contrario, cuando la estrategia empresarial se basa en la mirada de la competencia, se puede caer fácilmente en la intimidación. Así se anula la posibilidad de una diferenciación y se pierden oportunidades para que una marca se destaque en el mercado.</p>
+
+                <blockquote>
+                    <p>Si estás enfocado en tus competidores, tendrás que esperar a que tu competidor haga algo nuevo. Estar enfocado en el consumidor permite ser más innovador.</p>
+                    <cite>Jeff Bezos, el magnate estadounidense que fundó Amazon y que en 2017 alcanzó el primer puesto en la lista de Forbes entre los hombres más ricos del mundo</cite>
+                </blockquote>
+
+                <p>El seguimiento y análisis de los competidores es parte del accionar de cualquier empresa. El conocimiento de lo que hacen y cómo se posicionan en el mercado es necesario para mantenerse actualizados e identificar áreas en las que se puede mejorar. Sin embargo, el foco siempre debe estar en las necesidades y expectativas de los clientes.</p>
+                <p>Los beneficios de pensar antes en el cliente que en los competidores son variados. En primer lugar, se pueden identificar nuevas oportunidades y nichos de mercado que otros pueden estar pasando por alto. Se establecen vínculos más sólidos con los consumidores y una mejor comprensión de sus necesidades, y es posible desarrollar una propuesta de valor única, diferente a la de los competidores.</p>
+                <p>Entre los empresarios exitosos hay un consenso generalizado: el foco de cualquier emprendimiento debe estar en las necesidades de los clientes antes que en la competencia.</p>
+            </div>
+        </article>
+
+        <!-- 6. Blanco -->
+        <article class="capitulo" id="zuckerberg">
+            <div class="titulo">
+                <h2>El que no arriesga, no gana</h2>
+                <h3>Mark Zuckerberg</h3>
+            </div>
+
+            <div class="texto">
+                <p>Todas las personas tienen experiencias que influyen sobre la manera de entender el riesgo y las recompensas. Lo que ha pasado en la vida de cada uno será una fuente determinante a la hora de tomar decisiones, más allá de la formación y los títulos académicos. Un hombre que creció en la pobreza seguramente tomará caminos distintos en relación con quien se formó en una casa sin necesidades. Sin embargo, el miedo y la incertidumbre pesan para todos, y la toma de riesgos es condición fundamental en el camino del éxito.</p>
+
+                <p class="destacado">Mark Zuckerberg, fundador de Facebook y actual CEO de Meta, dijo que en un mundo que está cambiando realmente rápido, la única estrategia que garantiza el fracaso es no tomar riesgos.</p>
+
+                <p>Pero los millonarios no asumen los peligros de manera inconsciente. Si bien la creación de riqueza implica cierto grado de riesgo, la mayoría asume “riesgos calculados”.</p>
+                <p>Este proceso incluye una evaluación minuciosa de los resultados potenciales y la probabilidad de éxito. Es lo contrario a la imprudencia e impulsividad, ya que requiere un enfoque estratégico para la toma de decisiones y el entendimiento de que el éxito nunca está garantizado. La capacidad de asumir riesgos calculados es una habilidad que separa a los empresarios exitosos de los que terminan fracasando.</p>
+                <p>El miedo y la incertidumbre se presentan en la mente de cualquier persona a la hora de asumir riesgos. Es fundamental hacerlo de forma equilibrada para maximizar las posibilidades de éxito.</p>
+                <p>Esta forma de asumir riesgos suele ser beneficiosa porque conduce al crecimiento y la innovación, mantiene a los empresarios por delante de la competencia y les permite adaptarse a los cambios en el mercado. Si bien siempre existe la posibilidad de fracasar, los riesgos calculados también suelen conseguir ganancias más elevadas.</p>
+            </div>
+        </article>
+
+        <!-- 7. Azul -->
+        <article class="capitulo" id="galperin">
+            <div class="titulo">
+                <h2>La mirada a largo plazo</h2>
+                <h3>Marcos Galperín</h3>
+            </div>
+
+            <div class="texto">
+                <p>Convertirse en millonario requiere de un plan y de una estrategia. La paciencia, la determinación y un pensamiento a largo plazo resultan valores cruciales para cualquier emprendedor con hambre de éxito, aun desde los primeros años de nuestra vida laboral.</p>
+                <p>La primera consigna es evaluar el presente para saber si se generan los suficientes recursos para lograr una fortuna a futuro. Normalmente, el inicio de nuestra carrera está marcado por un empleo en relación de dependencia dentro del rubro de la formación personal, pero este lugar no es el más recomendado para conseguir el objetivo de la acumulación.</p>
+
+                <blockquote>
+                    <p>Mirar a largo plazo es fundamental porque es muy difícil que haya un éxito de un día para el otro o rápidamente.</p>
+                    <cite>Marcos Galperín, el dueño de Mercado Libre y la persona más rica de Argentina</cite>
+                </blockquote>
+
+                <p>Además es importante tener una planificación clara en metas y tiempos. De lo contrario, se puede caer en cambios bruscos a mitad del camino que resultan demoledores para el crecimiento y el desarrollo de un proyecto.</p>
+                <p>Galperín comparte la idea de Covey de una planificación adecuada como hábito del éxito, así como una dedicación a las cosas que importan, estableciendo prioridades.</p>
+                <p>Todos los millonarios recorrieron caminos con obstáculos y dificultades. La planificación adecuada a largo plazo no está exenta del fracaso, pero es la mejor manera de generar una fortuna a futuro.</p>
+                <p>Frente a las tentaciones de establecer metas pequeñas y fáciles de conseguir, se impone la idea de pensar en grande y que el objetivo sea de ese tamaño, para que el esfuerzo sea mayor.</p>
+                <p>De cualquier forma, los contratiempos están a la vuelta de la esquina y siempre habrá obstáculos y pasos atrás que obligarán a reconfiguraciones. Por eso, al planear a largo plazo, también es recomendable volver a una máxima que ya conocemos: ser tolerante al fracaso. Es importante combinar la sabiduría de distintos empresarios, ya que ninguno de estos consejos funciona de forma independiente.</p>
+            </div>
+        </article>
+
+    </main>
+
+
+    <!-- ===========================================
+         RESUMEN Y CONCLUSIÓN
+    =========================================== -->
+    <section id="resumen">
+
+        <h2>Resumen y conclusión</h2>
+
+        <div class="columnas">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Quién</th>
+                        <th>Qué hacer</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Warren Buffett</td><td>Ahorrar antes de gastar</td></tr>
+                    <tr><td>Bill Gates</td><td>Aprender de los fracasos</td></tr>
+                    <tr><td>Carlos Slim</td><td>Mantener la austeridad</td></tr>
+                    <tr><td>Jack Ma</td><td>Contratar a la gente correcta</td></tr>
+                    <tr><td>Jeff Bezos</td><td>Pensar primero en el cliente</td></tr>
+                    <tr><td>Mark Zuckerberg</td><td>Tomar riesgos calculados</td></tr>
+                    <tr><td>Marcos Galperín</td><td>Planear a largo plazo</td></tr>
+                </tbody>
+            </table>
+
+            <div class="texto">
+                <p>El pensamiento de los millonarios más destacados es diverso y profundo. Han compartido los principios clave detrás de su éxito, recopilados en este texto, Así piensa un millonario, disponible en la aplicación de Kibit.</p>
+                <p>La gestión eficaz de las finanzas personales implica tanto el ahorro como la inversión.</p>
+                <p>Los millonarios a menudo enfatizan la importancia de reservar una porción de los ingresos para ahorros antes de realizar gastos, como parte de una estrategia de planificación a largo plazo destinada a incrementar su patrimonio.</p>
+                <p>Un consejo similar dan en el libro El hombre más rico de Babilonia, sobre apartar un 10% de los ingresos al ahorro.</p>
+                <p>Además, la austeridad es fundamental. El objetivo no es vivir una fantasía de riqueza desmedida, sino más bien evitar el gasto en lujos innecesarios, concentrándose en ahorrar e invertir. Estos son elementos esenciales para quienes desean acumular riqueza.</p>
+                <p>La adopción de una visión a largo plazo mediante el ahorro, la austeridad y la inversión implica asumir riesgos calculados para permanecer competitivos, adaptarse y tomar decisiones informadas que a menudo resultan en mayores beneficios.</p>
+                <p>Otro aspecto crucial es la formación de un equipo eficaz, seleccionando a miembros no por ser los mejores en general, sino por ser los más adecuados para las necesidades específicas de la empresa, priorizando siempre las demandas de los clientes sobre las características de la competencia.</p>
+                <p>Sin embargo, incluso con una estrategia y planificación sólidas, los obstáculos son inevitables. Aceptar el fracaso como parte del proceso es esencial, aprendiendo de cada revés para mejorar el futuro. Quienes han alcanzado un éxito económico significativo también han sabido sacar lecciones de sus errores.</p>
+
+                <a class="boton" href="#portada">Volver al inicio</a>
+            </div>
+
+        </div>
 
     </section>
+
+
+    <!-- ===========================================
+         PIE DE PÁGINA
+    =========================================== -->
+    <footer>
+        <p>Resumen de Fernando Sánchez Mejía a partir del material de Kibit.</p>
+        <p>
+            <a href="https://github.com/Freddy875" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://open.spotify.com/show/1dTpXFqErdRUxPYwoHJUOZ" target="_blank" rel="noopener">Podcast en Spotify</a>
+        </p>
+    </footer>
 
 </body>
 
